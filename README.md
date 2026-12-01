@@ -22,8 +22,8 @@
 
 ## 💫 About Me
 
-- **Current Project** : LLM Models
-- **Learning** : Blockchain and Solidity
+- **Current Project** : LLM Models 
+- **Learning** : Rust 
 - **Collaboration** : Open to contributors and collaborations
 - **Contact** : vedant3066@gmail.com
 
